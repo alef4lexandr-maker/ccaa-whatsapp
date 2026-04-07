@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Diretrizes de Atendimento no WhatsApp — CCAA Campina Grande</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f0f2f5;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #075e54;
+      color: white;
+      padding: 36px 24px 28px;
+      text-align: center;
+    }
+    header h1 { font-size: 1.7rem; margin-bottom: 6px; }
+    header p  { font-size: 0.95rem; opacity: 0.85; }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 60px;
+    }
+
+    /* ── seção ── */
+    section { margin-bottom: 40px; }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #075e54;
+      border-bottom: 2px solid #075e54;
+      padding-bottom: 6px;
+      margin-bottom: 18px;
+    }
+    .section-title .icon { font-size: 1.3rem; }
+
+    /* ── cards de boas práticas ── */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: white;
+      border-left: 4px solid #25d366;
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: 0 1px 4px rgba(0,0,0,.08);
+    }
+    .card h3 { font-size: 0.88rem; font-weight: 700; color: #075e54; margin-bottom: 6px; }
+    .card p  { font-size: 0.85rem; color: #444; }
+
+    /* ── regras de formatação ── */
+    .rules { list-style: none; }
+    .rules li {
+      background: white;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      box-shadow: 0 1px 4px rgba(0,0,0,.07);
+      font-size: 0.9rem;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .rules li .bullet {
+      background: #25d366;
+      color: white;
+      border-radius: 50%;
+      width: 22px; height: 22px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .rules li strong { color: #075e54; }
+
+    /* ── exemplos antes x depois ── */
+    .example-block {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 1px 4px rgba(0,0,0,.08);
+      margin-bottom: 20px;
+      overflow: hidden;
+    }
+    .example-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      padding: 10px 16px;
+    }
+    .before .example-label { background: #fdecea; color: #c0392b; }
+    .after  .example-label { background: #e8f5e9; color: #1b7a37; }
+
+    .bubble-wrap {
+      padding: 14px 16px;
+      background: #ece5dd;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .bubble {
+      max-width: 88%;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 0.88rem;
+      line-height: 1.55;
+      white-space: pre-wrap;
+    }
+    .bubble-atendente {
+      background: #dcf8c6;
+      align-self: flex-end;
+      border-top-right-radius: 2px;
+    }
+    .bubble-cliente {
+      background: white;
+      align-self: flex-start;
+      border-top-left-radius: 2px;
+    }
+
+    .example-context {
+      font-size: 0.78rem;
+      color: #666;
+      padding: 8px 16px 14px;
+      font-style: italic;
+    }
+
+    /* ── checklist rápido ── */
+    .checklist { list-style: none; }
+    .checklist li {
+      font-size: 0.9rem;
+      padding: 9px 14px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      background: white;
+      box-shadow: 0 1px 3px rgba(0,0,0,.06);
+      display: flex;
+      gap: 10px;
+    }
+    .checklist li::before {
+      content: "✓";
+      color: #25d366;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.78rem;
+      color: #888;
+      padding-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>📱 Diretrizes de Atendimento no WhatsApp</h1>
+  <p>CCAA Campina Grande — Guia prático para um atendimento de qualidade</p>
+</header>
+
+<div class="container">
+
+  <!-- ── 1. BOAS PRÁTICAS ── -->
+  <section>
+    <div class="section-title"><span class="icon">💡</span> Boas Práticas de Atendimento</div>
+    <div class="cards">
+
+      <div class="card">
+        <h3>Tratamento respeitoso</h3>
+        <p>Use sempre <em>senhor</em> ou <em>senhora</em>. Esse é o padrão cultural da nossa região e transmite respeito e profissionalismo.</p>
+      </div>
+
+      <div class="card">
+        <h3>Personalize pelo nome</h3>
+        <p>Chame o cliente pelo nome ao longo da conversa. Isso cria proximidade e demonstra atenção ao atendimento.</p>
+      </div>
+
+      <div class="card">
+        <h3>Responda com agilidade</h3>
+        <p>Responda o mais rápido possível. Caso precise de tempo, informe o cliente: <em>"Em instantes verifico para o senhor."</em></p>
+      </div>
+
+      <div class="card">
+        <h3>Tom cordial e objetivo</h3>
+        <p>Seja gentil, mas vá direto ao ponto. Evite textos longos demais — o WhatsApp pede mensagens curtas e claras.</p>
+      </div>
+
+      <div class="card">
+        <h3>Confirme o entendimento</h3>
+        <p>Ao final de uma orientação, verifique: <em>"Ficou claro, senhora Ana? Posso ajudar em mais alguma coisa?"</em></p>
+      </div>
+
+      <div class="card">
+        <h3>Evite gírias e abreviações</h3>
+        <p>Não use "blz", "vc", "tá bom" etc. Mantenha um vocabulário formal e natural ao mesmo tempo.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── 2. REGRAS DE FORMATAÇÃO ── -->
+  <section>
+    <div class="section-title"><span class="icon">📐</span> Regras de Formatação das Mensagens</div>
+    <ul class="rules">
+
+      <li>
+        <span class="bullet">1</span>
+        <span><strong>Mensagens curtas:</strong> Limite cada mensagem a <strong>2 ou 3 linhas</strong>. Se o assunto for longo, divida em 2 mensagens separadas.</span>
+      </li>
+      <li>
+        <span class="bullet">2</span>
+        <span><strong>Uma ideia por vez:</strong> Não misture saudação, informação e pergunta numa mesma mensagem. Cada bloco tem sua vez.</span>
+      </li>
+      <li>
+        <span class="bullet">3</span>
+        <span><strong>Quebre linhas com intenção:</strong> Use Enter para separar partes da mensagem, facilitando a leitura no celular.</span>
+      </li>
+      <li>
+        <span class="bullet">4</span>
+        <span><strong>Sem bloco de texto:</strong> Evite mensagens com tudo colado, sem espaçamento. Parágrafos curtos ajudam a leitura.</span>
+      </li>
+      <li>
+        <span class="bullet">5</span>
+        <span><strong>Use listas quando listar:</strong> Se precisar apresentar horários, valores ou opções, use traços ou números para organizar.</span>
+      </li>
+      <li>
+        <span class="bullet">6</span>
+        <span><strong>Pontuação correta:</strong> Não esqueça ponto final, vírgulas e acentuação. Mensagens bem escritas passam credibilidade.</span>
+      </li>
+
+    </ul>
+  </section>
+
+  <!-- ── 3. EXEMPLOS ANTES X DEPOIS ── -->
+  <section>
+    <div class="section-title"><span class="icon">🔄</span> Exemplos Práticos — Antes × Depois</div>
+
+    <!-- Exemplo 1 -->
+    <div class="example-block before">
+      <div class="example-label">❌ Antes — Saudação inicial</div>
+      <div class="bubble-wrap">
+        <div class="bubble bubble-atendente">oi tudo bem? vc quer informação sobre as turmas?</div>
+      </div>
+      <div class="example-context">Problema: informal, sem identificação, sem saudação adequada.</div>
+    </div>
+    <div class="example-block after">
+      <div class="example-label">✅ Depois — Saudação inicial</div>
+      <div class="bubble-wrap">
+        <div class="bubble bubble-atendente">Boa tarde! 😊
+Aqui é a CCAA Campina Grande.
+Em que posso ajudar o senhor?</div>
+      </div>
+      <div class="example-context">Melhoria: saudação com horário, identificação da escola, tratamento adequado e pergunta objetiva.</div>
+    </div>
+
+    <!-- Exemplo 2 -->
+    <div class="example-block before">
+      <div class="example-label">❌ Antes — Informando horários</div>
+      <div class="bubble-wrap">
+        <div class="bubble bubble-atendente">as turmas são de manhã as 8h e de tarde as 14h e de noite as 18h30 e 20h tem tb</div>
+      </div>
+      <div class="example-context">Problema: tudo em uma linha, sem formatação, difícil de ler.</div>
+    </div>
+    <div class="example-block after">
+      <div class="example-label">✅ Depois — Informando horários</div>
+      <div class="bubble-wrap">
+        <div class="bubble bubble-atendente">Os horários disponíveis para a senhora são:
+
+• Manhã — 8h00
+• Tarde — 14h00
+• Noite — 18h30 e 20h00
+
+Algum desses se encaixa melhor na sua rotina?</div>
+      </div>
+      <div class="example-context">Melhoria: lista organizada, fácil de visualizar, encerra com pergunta para continuar o diálogo.</div>
+    </div>
+
+    <!-- Exemplo 3 -->
+    <div class="example-block before">
+      <div class="example-label">❌ Antes — Confirmando matrícula</div>
+      <div class="bubble-wrap">
+        <div class="bubble bubble-cliente">quero me matricular</div>
+        <div class="bubble bubble-atendente">ok pode vir aqui na escola qualquer dia das 8 as 18h levar rg e cpf e o pagamento da matricula é 150</div>
+      </div>
+      <div class="example-context">Problema: falta de gentileza, ausência do nome, informações misturadas, sem pontuação.</div>
+    </div>
+    <div class="example-block after">
+      <div class="example-label">✅ Depois — Confirmando matrícula</div>
+      <div class="bubble-wrap">
+        <div class="bubble bubble-cliente">Quero me matricular.</div>
+        <div class="bubble bubble-atendente">Que ótimo, senhora Carla! Ficamos felizes em tê-la conosco. 😊</div>
+        <div class="bubble bubble-atendente">Para realizar a matrícula, a senhora precisará trazer:
+• RG e CPF
+• Taxa de matrícula: R$ 150,00
+
+Atendemos de segunda a sexta, das 8h às 18h.</div>
+        <div class="bubble bubble-atendente">Tem alguma dúvida antes de vir?</div>
+      </div>
+      <div class="example-context">Melhoria: entusiasmo, nome da cliente, lista clara com documentos, informações separadas por assunto.</div>
+    </div>
+
+    <!-- Exemplo 4 -->
+    <div class="example-block before">
+      <div class="example-label">❌ Antes — Encerramento</div>
+      <div class="bubble-wrap">
+        <div class="bubble bubble-atendente">ok flw</div>
+      </div>
+      <div class="example-context">Problema: encerramento abrupto e informal.</div>
+    </div>
+    <div class="example-block after">
+      <div class="example-label">✅ Depois — Encerramento</div>
+      <div class="bubble-wrap">
+        <div class="bubble bubble-atendente">Fico à disposição, senhor Carlos.
+Até logo e bom estudo! 😊</div>
+      </div>
+      <div class="example-context">Melhoria: encerramento cordial com nome, reforça o vínculo com a escola.</div>
+    </div>
+
+  </section>
+
+  <!-- ── 4. CHECKLIST RÁPIDO ── -->
+  <section>
+    <div class="section-title"><span class="icon">✅</span> Checklist Rápido — Antes de Enviar</div>
+    <ul class="checklist">
+      <li>Usei senhor / senhora corretamente?</li>
+      <li>Chamei o cliente pelo nome ao menos uma vez?</li>
+      <li>Minha mensagem tem no máximo 2 a 3 linhas ou está bem organizada?</li>
+      <li>Separei as informações em blocos ou lista quando necessário?</li>
+      <li>Revisei a pontuação e a ortografia?</li>
+      <li>Terminei com uma pergunta ou frase de encerramento cordial?</li>
+    </ul>
+  </section>
+
+</div>
+
+<footer>
+  CCAA Campina Grande — Diretrizes internas de atendimento · 2026
+</footer>
+
+</body>
+</html>
